@@ -131,6 +131,7 @@ clear:both;
 
 #profile_img{
     height: 100vh;
+    float: right;
 }
 
 #about_p{
